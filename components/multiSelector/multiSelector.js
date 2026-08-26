@@ -147,6 +147,9 @@ Component({
         });
         this.triggerEvent('change',{value: this.data.value});
       }
+    },
+    noneEnoughPeople() {
+      console.log('啥也不干就行，空函数哈哈哈');
     }
   }
 })
